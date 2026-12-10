@@ -1,0 +1,50 @@
+{
+  "setup": {
+    "window": 60,
+    "horizon": 5,
+    "seeds": [
+      1,
+      2,
+      3
+    ],
+    "test_samples": 586,
+    "test_start": "2024-07-25",
+    "test_end": "2026-11-23"
+  },
+  "models": [
+    {
+      "model": "LSTM",
+      "RMSE_mean": 0.8981336156527201,
+      "RMSE_std": 0.000867056334629679,
+      "MAE_mean": 0.5911838610967001,
+      "MAE_std": 0.004495468553229628,
+      "Corr_mean": 0.36516353780272826,
+      "Corr_std": 0.009532283719362057,
+      "train_seconds_mean": 19.34122938633315,
+      "train_seconds_std": 2.508557159257498
+    },
+    {
+      "model": "RNN",
+      "RMSE_mean": 0.9085737069447836,
+      "RMSE_std": 0.021026402033060814,
+      "MAE_mean": 0.5792252818743387,
+      "MAE_std": 0.003944605052612661,
+      "Corr_mean": 0.37211968109625326,
+      "Corr_std": 0.021725937249727604,
+      "train_seconds_mean": 16.099369317999997,
+      "train_seconds_std": 4.05189840613466
+    }
+  ],
+  "baselines": {
+    "Last 20-day volatility": {
+      "RMSE": 1.0281563454530225,
+      "MAE": 0.702187741136368,
+      "Corr": 0.2833365178593838
+    },
+    "Training average": {
+      "RMSE": 0.9594764113426208,
+      "MAE": 0.655002772808075,
+      "Corr": null
+    }
+  }
+}

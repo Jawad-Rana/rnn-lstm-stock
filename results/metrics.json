@@ -1,0 +1,56 @@
+{
+  "rnn": {
+    "RMSE": 4.320840681120177,
+    "MAE": 2.9802278113828806,
+    "MAPE": 1.1798221458370977,
+    "R2": 0.9902030073827005,
+    "Direction": 51.78875638841567,
+    "train_seconds": 12.714120453000078,
+    "epochs_run": 18,
+    "best_epoch": 6,
+    "params": 12673,
+    "inference_ms": 17.98111599987351
+  },
+  "lstm": {
+    "RMSE": 4.314557232194164,
+    "MAE": 2.9770271579274934,
+    "MAPE": 1.1780953126921918,
+    "R2": 0.9902314806115067,
+    "Direction": 53.833049403747864,
+    "train_seconds": 8.827859505000106,
+    "epochs_run": 13,
+    "best_epoch": 1,
+    "params": 50497,
+    "inference_ms": 35.72024200002488
+  },
+  "naive": {
+    "RMSE": 4.316662943805769,
+    "MAE": 2.9885236797274275,
+    "MAPE": 1.181675967329183,
+    "R2": 0.99022194326939,
+    "Direction": 0.17035775127768313
+  },
+  "setup": {
+    "ticker": "AAPL",
+    "source": "Yahoo Finance (adjusted close)",
+    "data_start": "2015-01-02",
+    "data_end": "2026-11-30",
+    "rows": 2995,
+    "window": 60,
+    "train_samples": 2054,
+    "val_samples": 294,
+    "test_samples": 587,
+    "test_start": "2024-07-30",
+    "test_end": "2026-11-30",
+    "epochs_max": 60,
+    "patience": 12,
+    "batch": 32,
+    "lr": 0.001,
+    "seed": 42,
+    "hidden": 64,
+    "layers": 2,
+    "dropout": 0.2,
+    "optimizer": "Adam",
+    "loss": "MSE"
+  }
+}
