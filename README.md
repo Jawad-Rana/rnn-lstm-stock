@@ -2,7 +2,7 @@
 
 **Deep Learning Project · Part B** — a basic RNN and an LSTM trained on the **same sequence dataset** with **identical settings**, then compared.
 
-🔗 **Live demo:** _add Streamlit link_ · 🎥 **Video:** _add YouTube link_ · 📄 **Report:** _add link_ · 💼 **LinkedIn:** _add link_
+🔗 **Live demo:** [rana-rnn-vs-lstm.streamlit.app](https://rana-rnn-vs-lstm.streamlit.app/) · 📄 **Report:** [PDF](https://drive.google.com/file/d/1RV0KqJrxVdp_E1HWTO9in7r-x4CJ4eCW/view) · 📁 **Dataset:** [Google Drive](https://drive.google.com/drive/folders/1ni4WQnasS9Pe1dXMoRxUVF658aZJuyGn) · 🧠 **Models:** [Google Drive](https://drive.google.com/drive/folders/1QsriG1GSTMWANK6_ql56ydMet5NdMKVa) · 🎥 **Video:** _coming soon_ · 💼 **LinkedIn:** _coming soon_
 
 ![Test predictions](results/03_test_predictions.png)
 
