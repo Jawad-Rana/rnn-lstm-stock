@@ -20,11 +20,11 @@ PROJECT_TITLE = "RNN vs LSTM — Stock Price Prediction"
 PROJECT_SUBTITLE = "Two recurrent neural networks, one dataset: which one predicts Apple's stock better?"
 DEVELOPER = "Rana Jawad"
 COURSE = "Deep Learning Project · Part B"
-DATASET_URL = ""    # Google Drive folder with AAPL.csv
-MODELS_URL = ""     # Google Drive folder with rnn_model.pth + lstm_model.pth
+DATASET_URL = "https://drive.google.com/drive/folders/1ni4WQnasS9Pe1dXMoRxUVF658aZJuyGn"    # Google Drive folder with AAPL.csv
+MODELS_URL = "https://drive.google.com/drive/folders/1QsriG1GSTMWANK6_ql56ydMet5NdMKVa"     # Google Drive folder with rnn_model.pth + lstm_model.pth
 VIDEO_URL = ""      # YouTube presentation
-REPORT_URL = ""     # project report
-GITHUB_URL = ""     # GitHub repository
+REPORT_URL = "https://drive.google.com/file/d/1RV0KqJrxVdp_E1HWTO9in7r-x4CJ4eCW/view"     # project report
+GITHUB_URL = "https://github.com/Jawad-Rana/rnn-lstm-stock"     # GitHub repository
 LINKEDIN_URL = ""   # LinkedIn post
 
 TICKER = "AAPL"
